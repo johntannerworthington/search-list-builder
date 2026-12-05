@@ -14,7 +14,7 @@ account shows something different, their account is right.
   - `location` is optional (for example `"Austin, Texas, United States"`). This folder does not send it.
   - `num` above 10 was ignored when we tested it. Every page is 10 results.
 - The answer: `organic` is the list of results. Each has `title`, `link`, `snippet` and `position`. `credits` is what
-  the call cost. An empty `organic` means Google has no more results for that search.
+  the call cost. One empty `organic` is not proof that Google has run out. The rule: a search is finished after two empty pages in a row (the script asks an empty page a second time before it stops).
 
 ## How it differs from the Maps and Places APIs
 

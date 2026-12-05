@@ -15,7 +15,7 @@ finished is never paid for twice. Standard library only.
 import argparse, csv, json, os, random, sys, threading, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from common import HERE, OUT, load_env, read_lines, root_domain, skip_set
+from common import HERE, OUT, load_env, read_lines, root_domain, skip_set, skipped
 
 URL = 'https://google.serper.dev/search'
 LIKELY_CREDITS = (12, 20)     # credits one search used in our coffee run (see README). Yours can differ.
@@ -207,7 +207,7 @@ def write_list(name, searches, skip, done):
         d = r['root_domain']
         if not d:
             continue
-        if d in skip:
+        if skipped(d, skip):
             skipped.add(d)
             continue
         seen_in.setdefault(d, set()).add((r['pass'], r['query']))

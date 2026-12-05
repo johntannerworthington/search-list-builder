@@ -85,3 +85,5 @@ Do these in order. Do not skip steps.
 - Read `skills/serper-search.md` before you change how Serper is called.
 - Read `skills/writing-searches.md` before you write or change searches.
 - One row per root domain. Never match or block on part of a domain: `skip.txt` holds whole root domains.
+  A shop on a shared address (`name.square.site`, `name.myshopify.com`) keeps the name in front, so each shop is its own row.
+- A search is finished after two empty pages in a row, never after one.

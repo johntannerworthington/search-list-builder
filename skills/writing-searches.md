@@ -25,9 +25,17 @@ Colombian, Guatemala Antigua) because that is how coffee people describe coffee.
 
 - Use the words that are on the company's own pages, for the product, the feature or the use.
 - Never a company or brand name. A search that names a company finds the one company we already know.
-- No "best", "top 10", "review", "vs", "near me", "how to", "jobs". Those bring back articles and lists.
-- Leave out words a company would not write about itself. A coffee company does not write "buy online" on its own
-  site, so "online store" and "buy online" add little.
+- "best" and "top 10" searches bring back more articles and fewer companies. Tested on coffee, 5 December 2026: ten
+  "best ..." searches, 43 in 100 websites were coffee brands; the same ten without "best", 59 in 100. They are still
+  worth a few searches for one reason: the articles they bring back link to companies, and `list_pages.py` collects
+  those (the ten "best" searches led to 56 readable pages and 133 more coffee brands). No "review", "vs", "how to",
+  "jobs".
+- Shopping words are fine. We expected "buy online" and "online store" to add little, because a company does not
+  write them about itself. The test said otherwise (5 December 2026, 20 searches each way, one run): with the words,
+  786 coffee brands for 291 credits; without, 646 for 318. The two sets also found different brands (433 only with,
+  293 only without), so use both forms.
+- Add places. "coffee roaster texas", "houston coffee roaster": 20 searches like these (ten states, ten cities) found
+  703 coffee brands for 304 credits, and 302 of them were not in a list built from 181 searches run twice.
 - 2 to 7 words, lowercase, the way a person types.
 - Change what the search means, not how it is worded. Twenty rewordings of one idea return mostly the same websites.
   When we built a list of companies that sell to dentists, searches written from different angles (who the product

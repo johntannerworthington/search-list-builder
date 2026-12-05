@@ -41,6 +41,13 @@ terminals, see "Or run it yourself".)
 
 Coffee brands, United States, 4 December 2026. Your market will differ.
 
+**What we tested about the searches themselves (5 December 2026, coffee, one run each).** "buy online" and "online
+store" in a search help: 20 searches with them found 786 coffee brands, the same 20 without found 646, for about the
+same credits. "best" and "top 10" searches bring back fewer companies (43 in 100 websites, against 59 in 100), but
+their articles link to companies, which `list_pages.py` collects. Adding a state or a city ("coffee roaster texas")
+found 302 coffee brands in 20 searches that 181 other searches, run twice, had not. `skills/writing-searches.md` has
+the details.
+
 **One search, five times.** "buy coffee online usa", every page, five runs:
 
 | After run | 1 | 2 | 3 | 4 | 5 |

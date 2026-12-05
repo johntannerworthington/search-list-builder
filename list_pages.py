@@ -17,7 +17,7 @@ Standard library only.
 import argparse, csv, re, ssl, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-from common import HERE, OUT, root_domain, skip_set
+from common import HERE, OUT, root_domain, skip_set, skipped
 
 AGENT = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) '
          'Chrome/126.0 Safari/537.36')
@@ -83,7 +83,7 @@ def main():
             own = root_domain(r['found_url'])
             for link in set(LINK.findall(html)):
                 d = root_domain(link)
-                if d and d != own and d not in have and d not in skip:
+                if d and d != own and d not in have and not skipped(d, skip):
                     found.setdefault(d, set()).add(r['found_url'])
 
     OUT.mkdir(exist_ok=True)
